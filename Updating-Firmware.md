@@ -36,5 +36,5 @@ TODO: Add image
 8. It will be black and eventually it will say Ender-3 V2 Neo Ready or something along those lines on the screen.
 9. If you are missing icons or anything else on the display looks wrong, remove the microsd, turn the machine off and restart it. If that doesn't fix the problem, turn the machine off, remove the display screen, and then put the microsd card into the slot on the back of the display (you have to remove the allen screens on the back of the screen and take the back off). Turn the machine back on, The screen will go blue and eventually it will say it has completed and will go to a black screen that has question marks on it. Remove the microsd from the screen, reinstall the screen to the side of the machine, and then turn the machine on. You should now be good!
 
-Congrats! You have updated your firmware. I would recommend reading through my fine-tuning your printer page next to get the z-offset, meshing, and extruder steps correct.
+Congrats! You have updated your firmware. I would recommend reading through my [fine-tuning your printer](https://github.com/conway220/Ender-3-V2-Neo-Setup/wiki/Fine-Tuning-your-printer) page next to get the z-offset, meshing, and extruder steps correct.
 
