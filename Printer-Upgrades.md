@@ -1,5 +1,6 @@
 # Bowden Extruder Tubing
 TODO
+[Capricorn Bowden Tubin](https://amzn.to/3GiyfNb)
 
 # Silent PSU cover
 TODO
@@ -14,4 +15,4 @@ TODO
 TODO
 
 # Remote Management
-TODO
+You can read my [octoprint guide here.](https://github.com/conway220/Ender-3-V2-Neo-Setup/wiki/Remote-Management-(Octoprint))
