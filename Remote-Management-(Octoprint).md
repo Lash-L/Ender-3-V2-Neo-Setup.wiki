@@ -24,7 +24,50 @@ If you are using a raspberry pi, you can use [Octopi](https://github.com/guysoft
 
 ### Docker
 docker is super straight forward and I am a big fan of this approach.
+1. [Install Docker (Steps for Ubuntu)](https://docs.docker.com/engine/install/ubuntu/)
+2. Once docker is installed
 
-### Standalone (Easiest in my opinion)
-3. Install as a standalone program.
 
+### Standalone (Easiest in my opinion) Instructions copied from [here](https://community.octoprint.org/t/setting-up-octoprint-on-a-raspberry-pi-running-raspberry-pi-os-debian/2337)
+1. Make sure you have python installed (most linux downloads come with it)
+2. Run the following commands
+
+~~~
+cd ~
+sudo apt update
+sudo apt install python3 python3-pip python3-dev python3-setuptools python3-venv git libyaml-dev build-essential libffi-dev libssl-dev
+mkdir OctoPrint && cd OctoPrint
+python3 -m venv venv
+source venv/bin/activate
+~~~
+
+~~~
+pip install pip --upgrade
+pip install octoprint
+~~~
+
+You may need to run 
+
+~~~
+sudo usermod -a -G tty (account-name)
+sudo usermod -a -G dialout (account-name)
+~~~
+
+~~~
+wget https://github.com/OctoPrint/OctoPrint/raw/master/scripts/octoprint.service && sudo mv octoprint.service /etc/systemd/system/octoprint.service
+~~~
+
+Adjust the paths to your octoprint binary in /etc/systemd/system/octoprint.service. If you set it up in a virtualenv as described above make sure your /etc/systemd/system/octoprint.service looks like this:
+
+ExecStart=/home/pi/OctoPrint/venv/bin/octoprint
+Then add the script to autostart using `sudo systemctl enable octoprint.service`.
+
+This will also allow you to start/stop/restart the OctoPrint daemon via
+
+`sudo service octoprint {start|stop|restart}`
+
+Go ahead and start octoprint. access it by going to http://ip-address-of-device:5000 if you don't know the ip address you can get it by running ifconfig in the terminal.
+
+## How to set it up
+Now that you have it installed there are a few things you should do.
+1. That the Usb end of the usb to micro-usb cable, get it so that the pins inside are facing upward and you can see them. grab some electrical tape, cut it and then using tweezers or anything that will allow you to reach far in, cover the last( far-right) pin with electrical tape. Basically the usb cable will send power to the printer and it will cause you all kinds of issues. By covering that pin, you stop the flow of power to the printer. I originally skipped this step and it caused me issues with my prints failing. you can test this works by plugging the usb into your device, and then plugging the micro-usb into the printer. Then turn off and unplug the printer. If the screen stays on, then power is still coming through the usb and you did not cover it correctly.
