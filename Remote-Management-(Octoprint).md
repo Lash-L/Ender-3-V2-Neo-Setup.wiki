@@ -57,9 +57,9 @@ sudo usermod -a -G dialout (account-name)
 wget https://github.com/OctoPrint/OctoPrint/raw/master/scripts/octoprint.service && sudo mv octoprint.service /etc/systemd/system/octoprint.service
 ~~~
 
-Adjust the paths to your octoprint binary in /etc/systemd/system/octoprint.service. If you set it up in a virtualenv as described above make sure your /etc/systemd/system/octoprint.service looks like this:
+Adjust the paths to your octoprint binary in /etc/systemd/system/octoprint.service. 
+you can do this by running `sudo nano /etc/systemd/system/octoprint.service` Then you should change the username to your username, and then in the path change pi to your username. This script assumes the default username is pi which is no longer allowed by raspberry pi.
 
-ExecStart=/home/pi/OctoPrint/venv/bin/octoprint
 Then add the script to autostart using `sudo systemctl enable octoprint.service`.
 
 This will also allow you to start/stop/restart the OctoPrint daemon via
