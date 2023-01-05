@@ -1,19 +1,19 @@
 NOTE: If you are reading this page I assume you have flashed Marlin onto your printer.
 
-#@ Use Chep's Profiles
+## Use Chep's Profiles
 A guy much smarter than me created various profiles that do a lot of optimization for cura printer profiles for the Ender 3 (and they work for the 3v2 as well).
 
 [His video is here](https://www.youtube.com/watch?v=jM_jdsx5yFc&t=165s&ab_channel=CHEP)
 
 These are his profiles: Download them all
 
-Best (0.12) : [https://social.thangs.com/m/184722]
+[Best (0.12)](https://social.thangs.com/m/184722)
 
-Good (0.20) : [https://social.thangs.com/m/184723]
+[Good (0.20)](https://social.thangs.com/m/184723)
 
-Extra Fast (0.28) : [https://social.thangs.com/m/186289]
+[Extra Fast (0.28)](https://social.thangs.com/m/186289)
 
-Hyper Fast (0.32) : [https://social.thangs.com/m/186263]
+[Hyper Fast (0.32)](https://social.thangs.com/m/186263)
 
 Once you have downloaded them, create a new machine profile settings in cura, then open each .3mf file one at a time in cura. It will add each profile. Then you can delete the machine profiles it created, and rename each profile. Use these instead of the default profiles. you will see a speed-up and better quality.
 
