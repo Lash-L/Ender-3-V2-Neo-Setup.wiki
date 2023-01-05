@@ -24,3 +24,19 @@ The only way I am aware of to figure out what motherboard fan you have is to rem
 Again, as far as I am aware there are on 24v fans for the motherboard. But you should double check, and if you have a different fan then me, please let me know.
 
 ![Motherboard Fan](https://raw.githubusercontent.com/conway220/Ender-3-V2-Neo-Setup/main/Printer_Part_Images/Fans/motherboard_fan_1.webp)
+
+## How do I know what stepper Drivers I have?
+You need to open up your machine where the motherboard is, and look at the microsd card reader. there will be a handwritten letter or a sticker.
+According to [this website:](https://printermods.co.uk/blogs/guides/creality-v4-2-2-v4-2-7-motherboard-stepper-driver-codes):
+
+The code is 
+~~~C = HR4988
+E = A4988
+A = TMC2208
+B = TMC2209
+H = TMC2225
+T5 = TMC2225
+T8 = TMC2208
+~~~
+
+You should probably have T8 as the neo should have the silent drivers.
