@@ -21,7 +21,7 @@ TODO: Add image
 1. Open VS Code and open the Marlin firmware source code as a new project
 2. In the /marlin/ folder replace the configuration.h, configuration_adv.h, and the version.h with my files.
 3. Replace the platformio.ini in the root directory with my platformio.ini.
-4. Change line 92 to whichever board version you have. I have both commented out. Delete the Generic V4 and replace with the V4.2.2 or V4.2.7. I don't know if this actual makes much of a difference as V4 is supposed to work for all 4.x, but I figure it is worth changing just in case
+4. Change line 92 in configuration.h to whichever board version you have. I have both commented out. Delete the Generic V4 and replace with the V4.2.2 or V4.2.7. I don't know if this actual makes much of a difference as V4 is supposed to work for all 4.x, but I figure it is worth changing just in case
 5. Look at the values of line 1491 in the configuration.h, My probe values are `NOZZLE_TO_PROBE_OFFSET { -37, -12.2, -1.47 } ` You should use a digital caliper to get your actual values, but these should be good enough for most people (Except the Z-Offset - which I would recommend fine tuning when you have installed the firmware.)
 6. As long as PlatformIO was installed(You may need to restart VS Code if you haven't), and you opened the source code folder correctly. There should be a Check mark at the bottom of the VS Code page. Hit that and let the firmware compile.
 
