@@ -20,15 +20,21 @@ The most popular remote management tool is Octoprint, that is what I use, so tha
 ## How to install
 There are three installation methods:
 ### OctoPi
-If you are using a raspberry pi, you can use [Octopi](https://github.com/guysoft/OctoPi), but personally, I am typically against installing a custom OS onto a device in a situation like this. You limit yourself. i.e. if you have a 8gb or 4gb raspberry pi, you may want to install some other services on it, such as home assistant or any other self-hosted piece of software. This is a perfectly good solution, but personally, I would recommend just installing a basic headless linux such as ubuntu and using that instead. Since this isn't the solution I would go for, for now I won't put instructions.
+If you are using a raspberry pi, you can use [Octopi](https://github.com/guysoft/OctoPi), Typically I am against specialized OS's on devices like this, because it limits your ability to run other services at the same time. BUT if you plan to use a camera with a raspberry pi, this is the easiest way to go.
+1. Install [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
+2. Enter your microsd into your pc
+3. Launch RPI imager
+4. Operating System -> Other Specific Purpose OS -> 3d Printing -> Octopi
+4. Select the microsd as the storage
+5. Configure: allow ssh, setup wifi (Unless you are using ethernet), and create a username and a password.
+6. Write
 
 ### Docker
-docker is super straight forward and I am a big fan of this approach.
 1. [Install Docker (Steps for Ubuntu)](https://docs.docker.com/engine/install/ubuntu/)
 2. Once docker is installed
 
 
-### Standalone (Easiest in my opinion) Instructions copied from [here](https://community.octoprint.org/t/setting-up-octoprint-on-a-raspberry-pi-running-raspberry-pi-os-debian/2337)
+### Standalone Instructions copied from [here](https://community.octoprint.org/t/setting-up-octoprint-on-a-raspberry-pi-running-raspberry-pi-os-debian/2337)
 1. Make sure you have python installed (most linux downloads come with it)
 2. Run the following commands
 
