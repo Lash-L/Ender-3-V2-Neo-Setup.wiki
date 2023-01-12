@@ -2,6 +2,10 @@
 * [Bowden Extruder](bowden-extruder-tubing--5-minutes)
 * [Hotend part cooling](#hot-end-part-cooling-30-minutes)
 
+# About these upgrades
+
+These are upgrades I figured out how to do through various tutorials, googling, and troubleshooting. All of the tools I recommend are the ones that I use, I would not feel comfortable recommending anything else.
+
 # Bowden Extruder Tubing ( 5 minutes)
 ## Why?
 The bowden tubing that comes with the ender heats up as it is installed going all the way against the nozzle. It will lose lubrication and PLA will get stuck or you will have other issues. This is a well document issue in ender 3s.
@@ -16,6 +20,7 @@ You can also replace to an all metal hotend, and CHEP did a video on this, but I
 * [Capricorn Bowden Tubin](https://amzn.to/3GiyfNb)
 * Wrench that came with Ender/ plyers
 * smallish flathead screwdriver
+* [Wire strippers](https://amzn.to/3vZ7Krr)
 * Maybe zip ties depending on your own opinion
 
 ## Steps
@@ -34,7 +39,7 @@ You can also replace to an all metal hotend, and CHEP did a video on this, but I
 # Hot end part cooling (30 minutes)
 
 ## Why?
-The stock fan is rather loud and can be quite annoying in my opinion. This is a solution
+The stock fan is rather loud and can be quite annoying in my opinion. Using an app on my phone, I got around 74db when I placed the phone up the part cooling fan. After this upgrade, I got around 55db
 
 ## Supplies
 * 24v 40mm fan of depth 10mm,15mm, or 20mm
