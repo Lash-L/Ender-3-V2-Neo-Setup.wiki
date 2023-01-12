@@ -27,7 +27,7 @@ Once you have downloaded them, create a new machine profile settings in cura, th
 1. Auto-Home
 2. Move z to 0.0
 3. Prepare->Z-Probe Wizard -> Probe z-Offset
-4. Use the typical paper test (lower the z-offset until a piece of paper is just barely getting caught by the nozzle (this can range a lot depending on the level of your bed and how the probe was installed on your machine in the factory.) I have seen values as low as 1.something and as high as 5.something.
+4. Use the typical paper test (lower the z-offset until a piece of paper is just barely getting caught by the nozzle (this can range a lot depending on the level of your bed and how the probe was installed on your machine in the factory.) I have seen values as low as 1.something and as high as 3.something.
 6. Tram the bed again
 
 ## Auto-Mesh Leveling
