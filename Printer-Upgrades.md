@@ -3,6 +3,7 @@
 The bowden tubing that comes with the ender heats up as it is installed going all the way against the nozzle. It will lose lubrication and PLA will get stuck or you will have other issues. This is a well document issue in ender 3s.
 
 Here is my tubing from only using the printer for a few weeks, it's not too bad, but you can see how it would start to be problematic
+
 ![My Tubing](https://github.com/conway220/Ender-3-V2-Neo-Setup/blob/main/Upgrades/Bowden_Tubing/bowden_tubing.jpg?raw=true)
 
 You can also replace to an all metal hotend, and CHEP did a video on this, but I liked the solution better, as it should also help filament go through a bit better and it was cheaper.
