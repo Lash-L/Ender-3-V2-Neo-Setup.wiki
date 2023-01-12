@@ -38,20 +38,8 @@ You can also replace to an all metal hotend, and CHEP did a video on this, but I
 
 # Hot end part cooling (30 minutes)
 
-
-https://user-images.githubusercontent.com/20257911/212200802-902a66af-2f75-44fa-beb0-df26d1a1352b.mp4
-
-
-Uploading old_hotend_fan.mp4…
-
-
-
 ## Why?
 The stock fan is rather loud and can be quite annoying in my opinion. Using an app on my phone, I got around 74db when I placed the phone up the part cooling fan. After this upgrade, I got around 55db
-
-
-
-
 
 ## Supplies
 * 24v 40mm fan of depth 10mm,15mm, or 20mm
