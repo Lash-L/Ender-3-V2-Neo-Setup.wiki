@@ -9,8 +9,8 @@ TODO: Add image
 # Requirements
 * [VS Code](https://code.visualstudio.com/)
 * [PlatformIO Extension for VS Code](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide)
-* [Latest Version of Marlin Professional Firmware designed for the Ender 3 v2 by Mriscoc](https://github.com/mriscoc/Ender3V2S1/releases)
-* [OEM Firmware for the Ender 3 V2 Neo (Download the source code)](https://www.creality.com/pages/download-ender-3-v2-neo)
+* [Latest Version of Marlin Professional Firmware designed for the Ender 3 v2 by Mriscoc (Download the source code)](https://github.com/mriscoc/Ender3V2S1/releases)
+* [OEM Firmware for the Ender 3 V2 Neo](https://www.creality.com/pages/download-ender-3-v2-neo)
 * [My Configuration files for Marlin](https://github.com/conway220/Ender-3-V2-Neo-Setup/tree/main/Marlin_Configurations) You can technically use one of the defaults that comes with the firmware, but I would recommend using mine as I know for sure my changes work.
 * [Know what board you have](https://raw.githubusercontent.com/conway220/Ender-3-V2-Neo-Setup/main/Printer_Part_Images/Fans/motherboard_fan_1.webp)
 * A microSd card (The one that came with your printer will work fine)
