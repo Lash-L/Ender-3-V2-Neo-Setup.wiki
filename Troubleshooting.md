@@ -8,3 +8,8 @@ Sometimes when you update firmware, you also need to update the firmware on your
 5. Take the firmware.zlib from the official creality firmware and the DWIN_SET folder or the private folder and put them both on the microsd
 6. Unplug the printer, put the microsd card in the microsd slot ON THE BACK OF THE DISPLAY!!! If you put it in the regular sd reader, it will not fix your problem.
 7. Plug in the printer, let the screen start up, it will say it is installing everything, and then once it finishes and it gets to a black screen with ??? or something similar on it, turn the printer off and remove the microsd card
+
+## I failed updating my firmware and now every time I try to install it again nothing happens.
+Once a firmware.bin is used once, it can't be used again. You have to change the name, i.e. add a 2 before the .bin.
+
+`firmware-20230106-003853.bin` becomes `firmware-20230106-003853_2.bin`
