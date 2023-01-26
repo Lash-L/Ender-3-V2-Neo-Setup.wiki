@@ -1,3 +1,5 @@
+If you are looking for more upgrades, I'd recommend looking at [malachus' post on reddit](https://www.reddit.com/r/Ender3V2NEO/comments/zaxivx/creality_ender_3_v2_neo_modification_and_upgrade/). He does a great job of keeping it up to date.
+
 # Table of Contents
 * [Bowden Extruder](bowden-extruder-tubing--5-minutes)
 * [Hotend part cooling](#hot-end-part-cooling-30-minutes)
