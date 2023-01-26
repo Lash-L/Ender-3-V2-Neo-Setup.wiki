@@ -2,7 +2,7 @@ If you are looking for more upgrades, I'd recommend looking at [malachus' post o
 
 # Table of Contents
 * [Bowden Extruder](bowden-extruder-tubing--5-minutes)
-* [Hotend part cooling](#hot-end-part-cooling-30-minutes)
+* [Hotend fan](#hot-end-fan-30-minutes)
 
 # About these upgrades
 
@@ -38,7 +38,7 @@ You can also replace to an all metal hotend, and CHEP did a video on this, but I
 10. screw the extruder cover back on
 11. Reload the filament.
 
-# Hot end part cooling (30 minutes)
+# Hot end (30 minutes)
 
 ## Why?
 The stock fan is rather loud and can be quite annoying in my opinion. Using an app on my phone, I got around 74db when I placed the phone up the part cooling fan. After this upgrade, I got around 55db
