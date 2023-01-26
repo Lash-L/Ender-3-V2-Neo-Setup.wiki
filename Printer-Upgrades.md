@@ -19,10 +19,10 @@ Here is my tubing from only using the printer for a few weeks, it's not too bad,
 You can also replace to an all metal hotend, and CHEP did a video on this, but I liked the solution better, as it should also help filament go through a bit better and it was cheaper.
 
 ## Supplies
-* [Capricorn Bowden Tubin](https://amzn.to/3GiyfNb)
+* [Capricorn Bowden Tubin](https://amzn.to/3WKNvsu)
 * Wrench that came with Ender/ plyers
 * smallish flathead screwdriver
-* [Wire strippers](https://amzn.to/3vZ7Krr)
+* [Wire strippers](https://amzn.to/3kLylGc)
 * Maybe zip ties depending on your own opinion
 
 ## Steps
@@ -47,8 +47,8 @@ The stock fan is rather loud and can be quite annoying in my opinion. Using an a
 * 24v 40mm fan of depth 10mm,15mm, or 20mm
 * 3D Printed shroud to match (10mm use stock), [15mm](https://www.thingiverse.com/thing:5783989), [20mm](https://www.thingiverse.com/thing:5748866)
 * [(Optional) Fan grill](https://www.digikey.com/en/products/detail/ebm-papst-inc/LZ29-1/441857?s=N4IgTCBcDaICwAYC2SAEAzAhgO1QcwCcBLAGxJAF0BfIA)
-* [Heat gun (Recommended)](https://amzn.to/3H1tYzq) or [Soldering Iron](https://amzn.to/3vWu2u3)
-* (Recommended) [Solder seal wire connectors](https://amzn.to/3ZAUwi7)
+* [Heat gun (Recommended)](https://amzn.to/3kEj4Xv) or [Soldering Iron](https://amzn.to/3DliuED)
+* (Recommended) [Solder seal wire connectors](https://amzn.to/3HdRwzM)
 * 2-4 Screws to fit your fan, I personally went to ACE to find these, but you can find them elsewhere depending on the size of your fan.
 * Zip-ties
 
