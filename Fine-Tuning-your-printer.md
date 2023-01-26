@@ -1,4 +1,6 @@
-NOTE: If you are reading this page I assume you have flashed Marlin onto your printer.
+NOTE: If you are reading this page I assume you have flashed Marlin onto your printer. 
+
+If you are looking for more fine tuning, I would recommend the [Eliis3dp guide](https://ellis3dp.com/Print-Tuning-Guide/)
 
 ## Use Chep's Profiles
 A guy much smarter than me created various profiles that do a lot of optimization for cura printer profiles for the Ender 3 (and they work for the 3v2 as well).
