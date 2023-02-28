@@ -9,15 +9,15 @@ Remote Management allows you to
 
 The most popular remote management tool is Octoprint, that is what I use, so that is what I will walk you through.
 ## Requirements:
-* A Device to run Octoprint on (I use a Raspberry pi, but those are hard to come by right now (use [rpilocator](https://rpilocator.com/?instock) to try to find one) Use the Raspberry Pi 3B, 3B+, 4B, or Zero 2, I would recommend with a minimum of 2GB of ram, I would probably go up to 4GB if you can. Or you can buy a [Renewed NUC](https://amzn.to/3HyTex9) - these are becoming increasingly popular with the self-hosted community because they are much more powerful than raspberry pis, they are available, and they aren't much more money. They do however use more energy.
+* A Device to run Octoprint on (I use a Raspberry pi, but those are hard to come by right now (use [rpilocator](https://rpilocator.com/?instock) to try to find one) Use the Raspberry Pi 3B, 3B+, 4B, or Zero 2, I would recommend with a minimum of 2GB of ram, I would probably go up to 4GB if you can. Or you can buy a [Renewed NUC](https://amzn.to/3kCfttm) - these are becoming increasingly popular with the self-hosted community because they are much more powerful than raspberry pis, they are available, and they aren't much more money. They do however use more energy.
 * If using a Raspberry pi:
   * Something to use for storage:
-    * Microsd cards work, but do go bad faster than normal and you have end up having to reinstall. but if you do go with a microsd (cheapest option), I would get a nicer microsd such as [Samsung High endurance](https://amzn.to/3RccvrG)
-    * M.2 ssd - to run this you need an [enclosure](https://amzn.to/3JhVev3) I found this cheap one on amazon, you will be limited by usb anyways so you don't need anything super high speed. And then you need a [m.2 ssd](https://amzn.to/3wv0FiP) If you plan to run other things on the pi, you may want to increase the size.
-  * Power Adapter - Again use a high quality one or you will end up regretting it. For the rpi4 use [Canakit 3.5A usb-c](https://amzn.to/3R75nwC) for the rpi3 use [Canakit 5A micro-usb](https://amzn.to/3DgRyGf)
-  * (Optional) [A Camera](https://amzn.to/3XWHk5C) - The quality on this camera isn't too high, for checking up on your print it should be fine, but if you want to make a cool timelapse or use any of the fancy octoprint ai to detect if the print failed, you may want to step up in quality. (you can also use a regular webcam)
+    * Microsd cards work, but do go bad faster than normal and you have end up having to reinstall. but if you do go with a microsd (cheapest option), I would get a nicer microsd such as [Samsung High endurance](https://amzn.to/3Zvj0Zd)
+    * M.2 ssd - to run this you need an [enclosure](https://amzn.to/3md0LJX) I found this cheap one on amazon, you will be limited by usb anyways so you don't need anything super high speed. And then you need a [m.2 ssd](https://amzn.to/41yT1BZ) If you plan to run other things on the pi, you may want to increase the size.
+  * Power Adapter - Again use a high quality one or you will end up regretting it. For the rpi4 use [Canakit 3.5A usb-c](https://amzn.to/3ZaBoqP) for the rpi3 use [Canakit 5A micro-usb](https://amzn.to/41vu1f4)
+  * (Optional) [A Camera](https://amzn.to/3ZajnIX) - The quality on this camera isn't too high, for checking up on your print it should be fine, but if you want to make a cool timelapse or use any of the fancy octoprint ai to detect if the print failed, you may want to step up in quality. (you can also use a regular webcam)
 * (Optional) If you aren't running a raspberry pi, you need a [Webcam](https://amzn.to/3Jhupac) if you want to be able to watch it print, any old webcam will do just try to find one that will fit a camera holder stl that someone has already made.
-* A High quality Data micro-usb cable with ferrite. I recommend this [Monoprice one](https://amzn.to/3XSayTq) Pick what color and length you want
+* A High quality Data micro-usb cable with ferrite. I recommend this [Monoprice one](https://amzn.to/3xYweCb) Pick what color and length you want
 
 ## How to install
 There are three installation methods:
