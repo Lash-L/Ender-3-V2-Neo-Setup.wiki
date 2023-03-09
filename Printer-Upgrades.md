@@ -90,7 +90,7 @@ I don't have clear data for this one as I do for the part cooling fan unfortunat
 
 ## How do I pick a fan?
 
-The best way I found was going to digikey and mouser and sorting by lowest db. The stock fan has a CFM of 15 and a db of 22. You want to find anything higher or equal to 15 CFM and lower than 22 dba. Personally, I ordered a backordered fan, and waited a few months to get a low dba/higher CFM.
+The best way I found was going to digikey and mouser and sorting by lowest db. The stock fan has a CFM of 15 and a db of 22. You want to find anything higher or equal to 15 CFM and lower than 22 dba [(Source for original fan specs)](https://github.com/Lash-L/Ender-3-V2-Neo-Setup/wiki/Printer-Specifications#psu-fan). Personally, I ordered a backordered fan, and waited a few months to get a low dba/higher CFM.
 
  Some people will use 12V fans and use a buck converter to use it instead of a 24V fan. You will probably get a quieter fan, but buck converters fail, and it is another step. I would personally recommend against it, but if that is something you want to do, you can find steps online.
 
