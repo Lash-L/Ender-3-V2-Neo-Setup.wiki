@@ -1,5 +1,8 @@
 If you are looking for more upgrades, I'd recommend looking at [malachus' post on reddit](https://www.reddit.com/r/Ender3V2NEO/comments/zaxivx/creality_ender_3_v2_neo_modification_and_upgrade/). He does a great job of keeping it up to date.
 
+NOTE: I am not an electrician, I am just a guy who does this for a hobby, as always take the needed precautions while working with electricity.
+
+
 # Table of Contents
 * [Bowden Extruder](bowden-extruder-tubing--5-minutes)
 * [Hotend fan](#hot-end-fan-30-minutes)
@@ -49,6 +52,7 @@ The stock fan is rather loud and can be quite annoying in my opinion. Using an a
 * [(Optional) Fan grill](https://www.digikey.com/en/products/detail/ebm-papst-inc/LZ29-1/441857?s=N4IgTCBcDaICwAYC2SAEAzAhgO1QcwCcBLAGxJAF0BfIA)
 * [Heat gun (Recommended)](https://amzn.to/3kvuJsf) or [Soldering Iron](https://amzn.to/3mhSEvO)
 * (Recommended) [Solder seal wire connectors](https://amzn.to/3EJSHXs)
+* [Wire strippers](https://amzn.to/3Y43ORL)
 * 2-4 Screws to fit your fan, I personally went to ACE to find these, but you can find them elsewhere depending on the size of your fan.
 * Zip-ties
 
@@ -72,7 +76,41 @@ Pick the lowest db rating that you are okay with price + cfm of. I would also se
 11. If you have a high pitched noise that goes in and out, it is probably an issue with the pwm frequency. You can enable `FAST_PWM_FAN` in configuration.adv and `#define FAST_PWM_FAN_FREQUENCY 31400` that helped me a little bit. 
 
 # Silent PSU cover
-TODO
+I don't have clear data for this one as I do for the part cooling fan unfortunately (if someone does this one, please tell me your results!), but the powersupply is a) poorly cooled and b) rather loud. I definitely noticed a difference replacing this fan even after replacing the part cooling fan as well.
+
+## Supplies
+* 24v fan (I got one of size 80x80x25, but any size will work as long as you can find a shroud
+* As long as you got a fan that is larger than the original, you will need new [legs](https://www.thingiverse.com/thing:4603075)
+* 3D Printed shroud to match [80x80x25](https://www.thingiverse.com/thing:4601320)
+* [Heat gun (Recommended)](https://amzn.to/3kvuJsf) or [Soldering Iron](https://amzn.to/3mhSEvO)
+* (Recommended) [Solder seal wire connectors](https://amzn.to/3EJSHXs)
+* Phillips head screw driver
+* [Wire strippers](https://amzn.to/3Y43ORL)
+
+## How do I pick a fan?
+
+The best way I found was going to digikey and mouser and sorting by lowest db. The stock fan has a CFM of 15 and a db of 22. You want to find anything higher or equal to 15 CFM and lower than 22 dba. Personally, I ordered a backordered fan, and waited a few months to get a low dba/higher CFM.
+
+ Some people will use 12V fans and use a buck converter to use it instead of a 24V fan. You will probably get a quieter fan, but buck converters fail, and it is another step. I would personally recommend against it, but if that is something you want to do, you can find steps online.
+
+Pick the lowest db rating that you are okay with price + cfm of. I would also search digikey for a matching fan cover.
+
+## Steps
+1. Print the shroud + legs for the psu cover
+2. Unplug the printer, leave the power switch on, and don't touch it for a few minutes(Let the capacitor drain)
+3. Tilt the printer on its side (carefully). Prop it up making sure you aren't putting pressure on the z axis motor.
+4. Remove the two screws on the bottom of the psu mount and the two screws on the top. You shouldbe able to slide it out.
+5. Remove the allen screws on the top of the psu holder and the allen screw that is on the bottom closest to the power plug.
+6. You can now take the bottom cover of the psu holder off and you should see the silver PSU.
+7. Be careful with the cables while you are working on it, make sure you don't put too much stress on them.
+8. There are four screws on the bottom of the sides of the psu, remove these and you should be able to take off that part. (You only need to do these four, all the other screws are holding other things in place)
+9. Remove the existing fan from the psu cover
+10. Cut the wires on both the existing fan and your new fan(Try to leave the same amount of space on both)
+11. Strip the wires about an inch on both sides
+11. For the red wires, Slide the solder seals connector(smallest size that will fit) on one side, then make both sides of the stripped wires into a hook. connect the two red wires with the hooks, then put pressure down and slightly twist. You want this to be secure. Then slide ths older seal connector over the wires so that the silver part is over the center of where the two wires meet. Use your heatgun to melt it until the solder is melted in the middle and the plastic is secure on the edges.
+12. Do the same for the black cable
+13. Secure the fan onto the new printer cover (make sure airflow is going the same way as the original!!) You can use the two screws that held down the original fan.
+14. Repeat the previous steps in reverse to get it back on! You will have two extra pieces of metal that are no longer in user (the cover for the psu and the bottom of the psu mount)
 
 # Silent Motherboard Cover
 TODO
