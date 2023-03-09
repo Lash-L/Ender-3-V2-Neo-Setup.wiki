@@ -6,7 +6,7 @@ NOTE: I am not an electrician, I am just a guy who does this for a hobby, as alw
 # Table of Contents
 * [Bowden Extruder](bowden-extruder-tubing--5-minutes)
 * [Hotend fan](#hot-end-fan-30-minutes)
-* [Silent PSU fan](#-
+* [Silent PSU fan](#silent-psu-fan-30-minutes)
 
 # About these upgrades
 
