@@ -6,6 +6,7 @@ NOTE: I am not an electrician, I am just a guy who does this for a hobby, as alw
 # Table of Contents
 * [Bowden Extruder](bowden-extruder-tubing--5-minutes)
 * [Hotend fan](#hot-end-fan-30-minutes)
+* [Silent PSU fan](#-
 
 # About these upgrades
 
@@ -75,7 +76,7 @@ Pick the lowest db rating that you are okay with price + cfm of. I would also se
 10. Re-attach the shroud and turn the printer back on!
 11. If you have a high pitched noise that goes in and out, it is probably an issue with the pwm frequency. You can enable `FAST_PWM_FAN` in configuration.adv and `#define FAST_PWM_FAN_FREQUENCY 31400` that helped me a little bit. 
 
-# Silent PSU cover
+# Silent PSU fan (30 minutes)
 I don't have clear data for this one as I do for the part cooling fan unfortunately (if someone does this one, please tell me your results!), but the powersupply is a) poorly cooled and b) rather loud. I definitely noticed a difference replacing this fan even after replacing the part cooling fan as well.
 
 ## Supplies
