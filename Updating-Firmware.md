@@ -29,7 +29,7 @@ TODO: Add image
 1. Format your microsd card to be FAT32 and have 4096 Bytes as the allocation unit size
 2. Place the firmware-xxxx-x-x-x.bin that can be found in the .pio/build/STM32F103RC_creality/ folder (Note if you have already flashed your firmware before, you may need to change the .bin name)
 3. Depending on your [https://github.com/mriscoc/Ender3V2S1/tree/Ender3V2S1-Released/display%20assets](Screen type) you should grab the private folder or the DWIN_SET folder from the display assets folder in the Marlin Source Code. Grab private if you have DACAI and grab DWIN_SET if you have DWIN. You can read more about this [here.](https://github.com/mriscoc/Ender3V2S1/tree/Ender3V2S1-Released/display%20assets) and put it on the sd card
-4. Grab the firmware.zlib from the OEM firmware and put it on the sd card
+4. Grab the firmware.zlib from the OEM firmware and put it on the sd card (this now seems to be included with mriscoc - so no need to grab from oem)
 5. Turn off and unplug the printer
 6. Place the microsd card in the front of the printer.
 7. Plug the printer back in and turn it on
