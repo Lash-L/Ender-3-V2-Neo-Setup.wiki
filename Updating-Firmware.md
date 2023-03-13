@@ -34,7 +34,25 @@ TODO: Add image
 6. Place the microsd card in the front of the printer.
 7. Plug the printer back in and turn it on
 8. It will be black and eventually it will say Ender-3 V2 Neo Ready or something along those lines on the screen.
-9. If you are missing icons or anything else on the display looks wrong, remove the microsd, turn the machine off and restart it. If that doesn't fix the problem, turn the machine off, remove the display screen, and then put the microsd card into the slot on the back of the display (you have to remove the allen screens on the back of the screen and take the back off). Turn the machine back on, The screen will go blue and eventually it will say it has completed and will go to a black screen that has question marks on it. Remove the microsd from the screen, reinstall the screen to the side of the machine, and then turn the machine on. You should now be good!
+9. If you are missing icons or anything else on the display looks wrong, remove the microsd, turn the machine off and restart it. If that doesn't fix the problem, turn the machine off, remove the display screen, and then put the microsd card into the slot on the back of the display (you have to remove the allen screens on the back of the screen and take the back off). Turn the machine back on, The screen will go blue with orange text and eventually it will go to the creality logo that has question marks on it. Remove the microsd from the screen, reinstall the screen to the side of the machine, and then turn the machine on. You should now be good!
+10. Follow [these](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview) steps to get g-code preview
 
 Congrats! You have updated your firmware. I would recommend reading through my [fine-tuning your printer](https://github.com/conway220/Ender-3-V2-Neo-Setup/wiki/Fine-Tuning-your-printer) page next to get the z-offset, meshing, and extruder steps correct.
 
+
+# Upgrading to mriscoc 20230312
+
+If you are reading this section, I assume you have already followed my guide once and you have the needed software to update the firmware.
+
+## Step one: Configuring marlin
+1. Write down any configurations you changed inside the menu, as those will be overridden when you update. (i.e. Z-offset)
+2. Download the latest mriscoc from [here](https://github.com/mriscoc/Ender3V2S1/releases/tag/20230312)
+3. Download my configuration from [here](https://github.com/Lash-L/Ender-3-V2-Neo-Setup/tree/main/Marlin_Configurations)
+4. Make any changes you want to to my configuration file
+Change line 92 in configuration.h to whichever board version you have. I have both commented out. Delete the Generic V4 and replace with the V4.2.2 or V4.2.7 (They are commented in my example, but you can manually set them by adding 22 or 27 to the end of the V4). I don't know if this actual makes much of a difference as V4 is supposed to work for all 4.x, but I figure it is worth changing just in case
+5. Look at the values of line 1491 in the configuration.h, My probe values are `NOZZLE_TO_PROBE_OFFSET { -37, -12.2, -1.47 } ` You should use a digital caliper to get your actual values, but these should be good enough for most people (Except the Z-Offset - which I would recommend fine tuning when you have installed the firmware.) Teaching Tech shows how to get these measurements [here](https://youtu.be/fN_ndWvXGBQ?t=177)
+6. Download the screen firmware from [here](https://github.com/mriscoc/Ender3V2S1/blob/Ender3V2S1-Released/display%20assets/dacai_update.zip?raw=true) - you probably don't need to do this - but it does not hurt. Previews worked for me without doing it. But I know not everyone has updated their screen firmware
+7. Follow [these](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview) steps to get g-code preview
+
+## Step two: Updating
+Follow the steps [here](https://github.com/Lash-L/Ender-3-V2-Neo-Setup/wiki/Updating-Firmware#step-two-install-the-firmware)
