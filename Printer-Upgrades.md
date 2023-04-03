@@ -23,10 +23,10 @@ Here is my tubing from only using the printer for a few weeks, it's not too bad,
 You can also replace to an all metal hotend, and CHEP did a video on this, but I liked the solution better, as it should also help filament go through a bit better and it was cheaper.
 
 ## Supplies
-* [Capricorn Bowden Tubin](https://amzn.to/3xWeZl4)
+* [Capricorn Bowden Tubin](https://amzn.to/3U1s32N)
 * Wrench that came with Ender/ plyers
 * smallish flathead screwdriver
-* [Wire strippers](https://amzn.to/3Y43ORL)
+* [Wire strippers](https://amzn.to/40DplTs)
 * Maybe zip ties depending on your own opinion
 
 ## Steps
@@ -51,9 +51,9 @@ The stock fan is rather loud and can be quite annoying in my opinion. Using an a
 * 24v 40mm fan of depth 10mm,15mm, or 20mm
 * 3D Printed shroud to match (10mm use stock), [15mm](https://www.thingiverse.com/thing:5783989), [20mm](https://www.thingiverse.com/thing:5748866)
 * [(Optional) Fan grill](https://www.digikey.com/en/products/detail/ebm-papst-inc/LZ29-1/441857?s=N4IgTCBcDaICwAYC2SAEAzAhgO1QcwCcBLAGxJAF0BfIA)
-* [Heat gun (Recommended)](https://amzn.to/3kvuJsf) or [Soldering Iron](https://amzn.to/3mhSEvO)
-* (Recommended) [Solder seal wire connectors](https://amzn.to/3EJSHXs)
-* [Wire strippers](https://amzn.to/3Y43ORL)
+* [Heat gun (Recommended)](https://amzn.to/3MfJmv1) or [Soldering Iron](https://amzn.to/3U1GCDu)
+* (Recommended) [Solder seal wire connectors](https://amzn.to/434TjRV)
+* [Wire strippers](https://amzn.to/3zKWpxj)
 * 2-4 Screws to fit your fan, I personally went to ACE to find these, but you can find them elsewhere depending on the size of your fan.
 * Zip-ties
 
@@ -83,10 +83,10 @@ I don't have clear data for this one as I do for the part cooling fan unfortunat
 * 24v fan (I got one of size 80x80x25, but any size will work as long as you can find a shroud
 * As long as you got a fan that is larger than the original, you will need new [legs](https://www.thingiverse.com/thing:4603075)
 * 3D Printed shroud to match [80x80x25](https://www.thingiverse.com/thing:4601320)
-* [Heat gun (Recommended)](https://amzn.to/3kvuJsf) or [Soldering Iron](https://amzn.to/3mhSEvO)
-* (Recommended) [Solder seal wire connectors](https://amzn.to/3EJSHXs)
+* [Heat gun (Recommended)](https://amzn.to/3MfJmv1) or [Soldering Iron](https://amzn.to/3U1GCDu)
+* (Recommended) [Solder seal wire connectors](https://amzn.to/434TjRV)
+* [Wire strippers](https://amzn.to/3zKWpxj)
 * Phillips head screw driver
-* [Wire strippers](https://amzn.to/3Y43ORL)
 
 ## How do I pick a fan?
 
@@ -121,7 +121,7 @@ TODO
 
 # Filament run-out sensor
 TODO
-[Official Creality Sensor](https://amzn.to/3xYvEEv)
+[Official Creality Sensor](https://amzn.to/3ZCG1sU)
 
 # Remote Management
 You can read my [octoprint guide here.](https://github.com/conway220/Ender-3-V2-Neo-Setup/wiki/Remote-Management-(Octoprint))
