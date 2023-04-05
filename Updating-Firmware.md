@@ -12,7 +12,7 @@ TODO: Add image
 * [Latest Version of Marlin Professional Firmware designed for the Ender 3 v2 by Mriscoc (Download the source code)](https://github.com/mriscoc/Ender3V2S1/releases)
 * [OEM Firmware for the Ender 3 V2 Neo](https://www.creality.com/pages/download-ender-3-v2-neo) - Should no longer be needed with newest version of mriscoc
 * [My Configuration files for Marlin](https://github.com/conway220/Ender-3-V2-Neo-Setup/tree/main/Marlin_Configurations) You can technically use one of the defaults that comes with the firmware, but I would recommend using mine as I know for sure my changes work.
-* [Know what board you have](https://raw.githubusercontent.com/conway220/Ender-3-V2-Neo-Setup/main/Printer_Part_Images/Fans/motherboard_fan_1.webp)
+* [Know what board you have](https://github.com/Lash-L/Ender-3-V2-Neo-Setup/wiki/Learn-your-printer-parts#how-do-i-know-what-motherboard-version-i-have)
 * A microSd card (The one that came with your printer will work fine)
 
 # Installing the Firmware
